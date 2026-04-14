@@ -1,0 +1,23 @@
+prime.py
+  943d77bb62739a70 2-5,7,9,11,15-16,20-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "722afa2a2699afb18885e4716259007a15fdc04a",
+  "prompts": {
+    "943d77bb62739a70": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "9a6e4be4-615d-43e3-8e65-93424b9a10d7",
+        "model": "copilot/auto"
+      },
+      "human_author": "Adity Samantray",
+      "messages": [],
+      "total_additions": 25,
+      "total_deletions": 20,
+      "accepted_lines": 24,
+      "overriden_lines": 0
+    }
+  }
+}
