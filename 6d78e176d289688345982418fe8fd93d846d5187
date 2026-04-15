@@ -1,0 +1,37 @@
+templates/auth.html
+  567633517bbe9704 1-21
+README.md
+  567633517bbe9704 1-29
+templates/dashboard.html
+  567633517bbe9704 1-19
+requirements.txt
+  567633517bbe9704 1
+templates/index.html
+  567633517bbe9704 1-17
+static/css/styles.css
+  567633517bbe9704 1-46
+static/js/script.js
+  567633517bbe9704 1-18
+app.py
+  567633517bbe9704 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "6d78e176d289688345982418fe8fd93d846d5187",
+  "prompts": {
+    "567633517bbe9704": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "4752be9c-83ed-45d2-9c7e-e94eaf719ff8",
+        "model": "copilot/auto"
+      },
+      "human_author": "Adity Samantray",
+      "messages": [],
+      "total_additions": 339,
+      "total_deletions": 218,
+      "accepted_lines": 184,
+      "overriden_lines": 0
+    }
+  }
+}
