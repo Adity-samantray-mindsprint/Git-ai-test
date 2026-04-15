@@ -1,0 +1,21 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "ed3c59f532bc05c62e2b3506e257626a13ead1e5",
+  "prompts": {
+    "567633517bbe9704": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "4752be9c-83ed-45d2-9c7e-e94eaf719ff8",
+        "model": "copilot/auto"
+      },
+      "human_author": "Adity Samantray",
+      "messages": [],
+      "total_additions": 55,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    }
+  }
+}
